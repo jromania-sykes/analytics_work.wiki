@@ -2,12 +2,12 @@
 
 I met with Diane and Danillo on the topic of integrating the Sankey site into SRC. My take aways from that discussion are as follows.
 
-*Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects and Diane would probably look to another report writer to do that type of work.  
-*Shiny visualizations require knowledge of R language.  
-*D3 requires knowledge of javascript, HTML5 and D3 library.
-*SRC is an ASP.net site that uses SRSS that can be modified to serve up D3 and Shiny documents.  
-*John R. can do the integration if makes sense from a resource perspective
-*There are various approaches of varying difficulty presented below. 
+* Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects and Diane would probably look to another report writer to do that type of work.  
+* Shiny visualizations require knowledge of R language.  
+* D3 requires knowledge of javascript, HTML5 and D3 library.
+* SRC is an ASP.net site that uses SRSS that can be modified to serve up D3 and Shiny documents.  
+* John R. can do the integration if makes sense from a resource perspective
+* There are various approaches of varying difficulty presented below. 
 
 ## Features and artifacts
 Requirements of added 
