@@ -2,9 +2,8 @@
 
 I met with Diane and Danillo on the topic of integrating the Sankey site into SRC. My take aways from that discussion are as follows.
 
-* Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects.Diane would probably look to another report writer to do that type of work.   
+* Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects. Diane would probably look to another report writer to do that type of work.   
 * SRC is an ASP.net site that uses SRSS that can be modified to serve up D3 and Shiny documents.  There are various approaches of varying difficulty presented below.
-
 
 ## Features and artifacts
 * Visualize and explore live data.  This requires database connection to data. 
