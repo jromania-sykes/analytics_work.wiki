@@ -2,12 +2,17 @@
 
 I met with Diane and Danillo on the topic of integrating the Sankey site into SRC. My take aways from that discussion are as follows.
 
-* Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects. Diane would probably look to another report writer to do that type of work.   
-* SRC is an ASP.net site that uses SRSS that can be modified to serve up D3 and Shiny documents.  There are various approaches of varying difficulty presented below.
+*Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects and Diane would probably look to another report writer to do that type of work.  
+*Shiny visualizations require knowledge of R language.  
+*D3 requires knowledge of javascript, HTML5 and D3 library.
+*SRC is an ASP.net site that uses SRSS that can be modified to serve up D3 and Shiny documents.  
+*John R. can do the integration if makes sense from a resource perspective
+*There are various approaches of varying difficulty presented below. 
 
 ## Features and artifacts
+Requirements of added 
 * Visualize and explore live data.  This requires database connection to data. 
-* Fine grained control who can see data.  This requires more than a page of links.  A 'visualization' would need to be added as a new type of report.
+* Fine grained control who can see data.  This requires more than a page of links.  A 'visualization' would need to be added as a new type of SRC report.
 * Add a fully self contained static html page
 * Add an interactive by not real time page
 * Ability to determine information about who created, added graph and when
