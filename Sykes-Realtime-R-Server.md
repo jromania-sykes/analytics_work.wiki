@@ -2,14 +2,12 @@
 
 I was able to install R on an Azure Ubuntu linux server and run our sample chat data through it to gauge its performance.  Using a 4x server with 7G memory I was able to achieve a throughput of 50 evaluations a second using 6 worker processes.  A single evaluation takes 1/10 the second or less.
 
+## Details
 
-## Goals  
+* RServe is a extension of R that allows a Rserve client talk to an R instance over the network.
+* Using and RServe, client you can set up a R environment, load libraries and Data sets and then execute R scripts in series.  In this case I was able to load the sentiment analysis and dictionary and then call the 'sentiment' function with a new chat message when it arrived.
+* RServe scales by 'fork-ing' a new instance for each connection.  By adding connections we can process a stream of text messages in parallel.
 
-* Create an R Server that we can use to run the "R" sentiment analysis in real-time in place of more expensive options.
-
-* Load the system to see if we can scale it up to handle the Sykes chat stream.
-
-
-## results
+## Next Steps?
 
 
