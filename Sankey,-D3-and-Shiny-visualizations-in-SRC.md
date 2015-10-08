@@ -1,6 +1,6 @@
 ##Summary
 
-I met with Diane and Danilo on the topic of integrating the Sankey site into the SRC platform. My take aways from that discussion are as follows.
+I met with Diane and Danilo on the topic of integrating the Sankey site into the SRC platform. My take aways from that discussion and some general points follows.
 
 * Danilo would probably not be the person to 'create' visualization artifacts.  Danilo is a key contributor on several projects and Diane would probably look to another report writer to do that type of work.  
 * Shiny visualizations require knowledge of 'R' language.  
