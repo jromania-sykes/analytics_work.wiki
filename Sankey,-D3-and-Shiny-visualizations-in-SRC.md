@@ -9,7 +9,7 @@ I met with Diane and Danilo on the topic of integrating the Sankey site into the
 * John R. can do the integration if makes sense from a resource perspective.
 
 ## Features and artifacts
-Below is a list of Key features whose inclusion set will impact the approach and development time.
+Below is a list of key features whose inclusion set will impact the approach and development time.
 
 * Visualize and explore live data.  This requires a database connection and either SRC or or the current Sankey ASP.net site would need manage the MVC to service the user interaction.
 * Fine-grained control of who can see data.  This would require that a 'visualization' be added as a new type of SRC report in the SRC code base.  Ability to determine information about who created, added graph and when.
