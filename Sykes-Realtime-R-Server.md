@@ -1,6 +1,6 @@
 ## Summary
 
-I was able to create a realtime 'R'processor/server on an Azure Ubuntu Linux VM and run our sample chat data through it to gauge its performance.  Using a 4x server with 7G memory I was able to achieve a throughput of 30 evaluations a second using 4 worker processes.  A single evaluation takes 1/10 the second or less.  
+I was able to create a real-time 'R' processor/server on an Azure Ubuntu Linux VM and run our sample chat data through it to gauge its performance.  Using a 4x server with 7G memory I was able to achieve a throughput of 30 evaluations a second using 4 worker processes.  A single evaluation takes 1/10 the second or less.  
 
 ## Details
 
