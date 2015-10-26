@@ -14,7 +14,12 @@
 * Azure
 
 ## Initiatives
-* Agent Needs help
+* Agent Needs Help
 * MarketPlace
 * HyperDash
 
+## Projects
+* Sykes DVD - Sankey
+* R Server
+* Spark
+* Nikon SPSS
