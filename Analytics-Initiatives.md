@@ -1,12 +1,19 @@
-# Analytics Overview
+## Analytics Overview
 
-## Visualization
-## R
-## SPSS
-## Natural Language
-* sentiment analysis
-* Categorization
-## Machine Learning
-## Predictive Analytics
+### Visualization
+### Predictive Analytics
+### Natural Language
+### Machine Learning
+### Streaming
+### Big Data
 
-## Market Place
+## Tools
+### R
+### SPSS
+### Spark
+### Azure
+
+## Initiatives
+### Agent Needs help
+### MarketPlace
+
