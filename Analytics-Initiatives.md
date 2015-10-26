@@ -16,7 +16,14 @@
 
 ## Initiatives
 * Agent Needs Help
+
+
   use several real-time variables to determine if an agent needs help on a call.
+ * length of call
+ * agents average handle time
+ * agents recent number of negative sentiments in chat
+
+
 
 * MarketPlace
 * HyperDash
