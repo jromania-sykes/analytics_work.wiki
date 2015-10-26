@@ -2,6 +2,7 @@
 
 * Visualization
 * Predictive Analytics
+
 * Natural Language
 * Machine Learning
 * Streaming
@@ -15,6 +16,8 @@
 
 ## Initiatives
 * Agent Needs Help
+  use several real-time variables to determine if an agent needs help on a call.
+
 * MarketPlace
 * HyperDash
 
